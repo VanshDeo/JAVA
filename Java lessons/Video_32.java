@@ -29,7 +29,7 @@ public class Video_32 {
        /* 
        int x=45;
        change(x);
-       System.out.println(x);
+       System.out.println(x);// Integer is not changed as it is called by value.
        */
  
 
@@ -37,7 +37,7 @@ public class Video_32 {
        //Changing the Array
        /* 
        change1(marks);
-       System.out.println(marks[0]);
+       System.out.println(marks[0]);// Array will change since it is called by reference.
        */
 
        gm();
